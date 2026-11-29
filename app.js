@@ -375,6 +375,7 @@
       'Hola PROEX 👋, quiero hacer este pedido:', '',
       ...lineas, '',
       `Subtotal aproximado: ${dinero(total())} (sin domicilio)`, '',
+      `Nombre: ${d.nombre}`,
       `Dirección: ${d.direccion}`,
       `Barrio: ${d.barrio}`,
       '', '(Pedido hecho desde el catálogo en línea)',
