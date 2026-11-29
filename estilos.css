@@ -33,8 +33,13 @@ button { font: inherit; color: inherit; cursor: pointer; }
 }
 .barra-logo { width: 46px; height: 46px; object-fit: contain; }
 .barra-texto { display: flex; flex-direction: column; line-height: 1.15; min-width: 0; }
-.barra-texto strong { font-size: 1.05rem; letter-spacing: .02em; }
+.barra-texto strong { font-size: 1.05rem; letter-spacing: .02em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .barra-texto span { font-size: .75rem; color: var(--suave); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.btn-instalar {
+  margin-left: auto; border: 1px solid #3a3a3a; background: #1a1a1a; color: var(--texto);
+  font-size: .72rem; font-weight: 800; padding: .45rem .65rem; border-radius: 999px; white-space: nowrap; flex: none;
+}
+.btn-instalar:not([hidden]) + .btn-carrito { margin-left: .5rem; }
 .btn-carrito {
   margin-left: auto; position: relative; width: 46px; height: 46px; border-radius: 50%;
   border: 0; background: var(--rojo); display: grid; place-items: center;
@@ -305,7 +310,7 @@ body.con-pedido .controles { padding-bottom: 4.4rem; }
 .aviso {
   position: fixed; left: 50%; top: 4.5rem; transform: translate(-50%, -20px); opacity: 0; z-index: 60;
   background: #fff; color: #111; font-weight: 700; font-size: .85rem; padding: .55rem 1rem; border-radius: 999px;
-  transition: opacity .25s, transform .25s; pointer-events: none; white-space: nowrap;
+  transition: opacity .25s, transform .25s; pointer-events: none; max-width: 90vw; text-align: center;
 }
 .aviso.ver { opacity: 1; transform: translate(-50%, 0); }
 
