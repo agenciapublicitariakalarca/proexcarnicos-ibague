@@ -78,8 +78,8 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .libro.simple { width: var(--pw); }
 /* lomo y sombra del libro abierto */
 .libro::before {
-  content: ""; position: absolute; inset: 8px -6px -10px; border-radius: 6px;
-  background: rgba(0,0,0,.6); filter: blur(14px); transform: translateZ(-2px);
+  content: ""; position: absolute; inset: 0; border-radius: 6px; pointer-events: none;
+  box-shadow: 0 14px 34px rgba(0,0,0,.7);
 }
 /* libro cerrado: la sombra solo bajo la tapa visible */
 .libro.cerrado:not(.simple)::before { left: 50%; }
@@ -93,7 +93,9 @@ button { font: inherit; color: inherit; cursor: pointer; }
   transform-origin: left center; transform-style: preserve-3d;
   transition: transform .85s cubic-bezier(.45,.05,.3,1);
 }
-.libro.simple .hoja { left: 0; width: 100%; }
+.libro.simple .hoja { left: 0; width: 100%; transition-duration: .6s; transition-timing-function: cubic-bezier(.3,.1,.3,1); }
+.hoja.lejos { visibility: hidden; }
+.hoja.girando { will-change: transform; }
 .hoja.vuelta { transform: rotateY(-180deg); }
 .libro.simple .hoja.vuelta { transform: rotateY(-178deg); }
 .libro.rapido .hoja { transition-duration: .45s; }
@@ -119,8 +121,8 @@ button { font: inherit; color: inherit; cursor: pointer; }
 /* brillo/sombra mientras la hoja gira */
 .cara::after {
   content: ""; position: absolute; inset: 0; z-index: 4; pointer-events: none; opacity: 0;
-  transition: opacity .4s;
-  background: linear-gradient(90deg, rgba(0,0,0,.0) 30%, rgba(0,0,0,.45));
+  transition: opacity .3s;
+  background: linear-gradient(90deg, transparent 30%, rgba(0,0,0,.4));
 }
 .hoja.girando .cara::after { opacity: 1; }
 /* borde de páginas apiladas */
@@ -128,16 +130,16 @@ button { font: inherit; color: inherit; cursor: pointer; }
 
 /* esquina para pasar la hoja */
 .doblez {
-  position: absolute; right: 0; bottom: 0; z-index: 5; width: 13%; aspect-ratio: 1;
+  position: absolute; right: 0; bottom: 0; z-index: 5; width: 12%; aspect-ratio: 1; transform-origin: 100% 100%;
   border: 0; padding: 0; background: linear-gradient(315deg, transparent 50%, rgba(255,255,255,.14) 50%, rgba(0,0,0,.35) 100%);
   border-top-left-radius: 4px;
   animation: doblez 2.6s ease-in-out infinite;
 }
-@keyframes doblez { 0%, 70%, 100% { width: 11%; } 85% { width: 16%; } }
+@keyframes doblez { 0%, 70%, 100% { transform: scale(1); } 85% { transform: scale(1.35); } }
 .cara.atras .doblez {
   right: auto; left: 0;
   background: linear-gradient(45deg, transparent 50%, rgba(255,255,255,.14) 50%, rgba(0,0,0,.35) 100%);
-  border-radius: 0 4px 0 0; animation: none; width: 11%;
+  border-radius: 0 4px 0 0; animation: none;
 }
 
 /* ---------- contenido de las páginas ---------- */
@@ -315,6 +317,8 @@ body.con-pedido .controles { padding-bottom: 4.4rem; }
   padding: 0 0 max(.45rem, env(safe-area-inset-bottom)); margin-top: -.3rem; letter-spacing: .04em;
 }
 body.con-pedido .firma-pie { display: none; }
+
+@media (max-width: 720px) { .doblez { animation: none; } }
 
 @media (prefers-reduced-motion: reduce) {
   .hoja, .libro { transition-duration: .01s !important; }

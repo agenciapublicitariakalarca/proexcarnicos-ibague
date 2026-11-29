@@ -172,13 +172,15 @@
       // las hojas que no se ven no reciben toques
       const visible = simple ? i === vueltas : (i === vueltas || i === vueltas - 1);
       h.inert = !visible;
+      // las lejanas ni se dibujan: el giro va más fluido en celular
+      h.classList.toggle('lejos', i < vueltas - 2 || i > vueltas + 1);
     });
   }
 
   function girar(h) {
-    h.classList.add('girando'); h.style.zIndex = 9999;
+    h.classList.remove('lejos'); h.classList.add('girando'); h.style.zIndex = 9999;
     clearTimeout(h._t);
-    h._t = setTimeout(() => { h.classList.remove('girando'); ordenar(); }, libro.classList.contains('rapido') ? 480 : 880);
+    h._t = setTimeout(() => { h.classList.remove('girando'); ordenar(); }, libro.classList.contains('rapido') ? 480 : simple ? 640 : 880);
   }
 
   function siguiente() {
@@ -358,7 +360,7 @@
   const form = $('#datos');
   try {
     const d = JSON.parse(localStorage.getItem(CONFIG.clave + '-datos')) || {};
-    for (const [k, v] of Object.entries(d)) if (form.elements[k] && k !== 'nota') form.elements[k].value = v;
+    for (const [k, v] of Object.entries(d)) if (form.elements[k]) form.elements[k].value = v;
   } catch (e) { /* nada */ }
 
   form.addEventListener('submit', e => {
@@ -373,11 +375,8 @@
       'Hola PROEX 👋, quiero hacer este pedido:', '',
       ...lineas, '',
       `Subtotal aproximado: ${dinero(total())} (sin domicilio)`, '',
-      `Nombre: ${d.nombre}`,
       `Dirección: ${d.direccion}`,
-      `Sector: ${d.sector}`,
-      `Cliente: ${d.tipo}`,
-      d.nota ? `Nota: ${d.nota}` : '',
+      `Barrio: ${d.barrio}`,
       '', '(Pedido hecho desde el catálogo en línea)',
     ].filter((l, i, a) => !(l === '' && a[i - 1] === '')).join('\n');
     const url = `https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(msg)}`;

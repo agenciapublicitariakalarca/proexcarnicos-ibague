@@ -56,22 +56,12 @@
     <p class="vacio" id="vacio">Aún no has agregado productos. Pasa las hojas del catálogo y toca <b>Agregar</b>.</p>
     <div class="totales" id="totales" hidden>
       <div><span>Subtotal</span><b id="subtotal">$0</b></div>
-      <p class="nota-peso">Valor aproximado: el peso puede variar un poco y el domicilio se coordina según tu sector. El valor final te lo confirmamos por WhatsApp.</p>
+      <p class="nota-peso">Valor aproximado: el peso puede variar un poco y el domicilio se coordina según tu barrio. El valor final te lo confirmamos por WhatsApp.</p>
     </div>
     <form class="datos" id="datos" hidden>
       <h3>Datos para la entrega</h3>
-      <label>Nombre<input name="nombre" autocomplete="name" required></label>
-      <label>Dirección y barrio<input name="direccion" autocomplete="street-address" required></label>
-      <label>Sector de Ibagué
-        <select name="sector" required>
-          <option value="">Elige…</option>
-          <option>Norte</option><option>Centro</option><option>Sur</option><option>Oriente</option><option>Occidente</option>
-        </select>
-      </label>
-      <label>Tipo de cliente
-        <select name="tipo"><option>Hogar</option><option>Negocio (restaurante, asadero, etc.)</option></select>
-      </label>
-      <label>Nota (opcional)<textarea name="nota" rows="2" placeholder="Ej.: corte en bistec, hora de entrega…"></textarea></label>
+      <label>Dirección<input name="direccion" autocomplete="street-address" placeholder="Ej.: Calle 10 # 5-20, casa 3" required></label>
+      <label>Barrio<input name="barrio" placeholder="Ej.: La Pola" required></label>
       <button class="enviar" type="submit">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.6 14.1c-.2.7-1.4 1.3-2 1.4-.5.1-1.1.1-1.8-.1a16 16 0 0 1-1.7-.6 13 13 0 0 1-5-4.4 5.6 5.6 0 0 1-1.2-3 3.2 3.2 0 0 1 1-2.4 1 1 0 0 1 .8-.4h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6a8.8 8.8 0 0 0 1.6 2 8 8 0 0 0 2.4 1.5c.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 1c.3.1.5.2.5.3a2.4 2.4 0 0 1 0 1.2Z"/></svg>
         Enviar pedido por WhatsApp
