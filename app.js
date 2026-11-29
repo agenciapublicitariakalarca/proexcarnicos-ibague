@@ -7,7 +7,7 @@
     telefonoVisible: '304 635 6119',
     porPagina: 6,
     clave: 'proex-pedido-v1',
-    kalarca: 'https://agenciapublicitariakalarca-tech.github.io/',
+    kalarca: 'https://kalarca.com/',
   };
 
   const $ = (s, el = document) => el.querySelector(s);
