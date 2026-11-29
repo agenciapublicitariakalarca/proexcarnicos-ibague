@@ -1,85 +1,10 @@
 <!doctype html>
-<html lang="es">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>PROEX Cárnicos · Catálogo de carnes en Ibagué</title>
-<meta name="description" content="Catálogo de PROEX Cárnicos: pollo, res, cerdo y más, con domicilio en Ibagué. Arma tu pedido y envíalo por WhatsApp.">
-<meta name="theme-color" content="#0d0d0d">
-<meta name="author" content="Kalarca">
-<meta property="og:title" content="PROEX Cárnicos · Catálogo">
-<meta property="og:description" content="Pollo, res, cerdo y más con domicilio en Ibagué. Pide por WhatsApp.">
-<meta property="og:image" content="logo.png">
-<link rel="icon" href="icono.png">
-<link rel="manifest" href="manifest.webmanifest">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="PROEX">
-<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<script src="como-app.js" data-nombre="PROEX" data-color="#e3161d" defer></script>
-<link rel="stylesheet" href="estilos.css">
-</head>
-<body>
-<header class="barra">
-  <img class="barra-logo" src="logo-chico.png" alt="PROEX Cárnicos">
-  <div class="barra-texto">
-    <strong>PROEX Cárnicos</strong>
-    <span>Domicilios en Ibagué · Lun–Sáb 6 a. m.–2 p. m.</span>
-  </div>
-  <button class="btn-instalar" id="instalar" type="button" hidden>📲 Instalar</button>
-  <button class="btn-carrito" id="abrirCarrito" aria-label="Ver mi pedido">
-    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.4 10.2a2 2 0 0 0 2 1.6h7.7a2 2 0 0 0 1.9-1.4L21 8H6.2"/><circle cx="10" cy="20" r="1.5"/><circle cx="17" cy="20" r="1.5"/></svg>
-    <span class="contador" id="contador" hidden>0</span>
-  </button>
-</header>
-
-<nav class="pestanas" id="pestanas" aria-label="Secciones del catálogo"></nav>
-
-<main class="escena" id="escena">
-  <div class="libro" id="libro" aria-live="polite"></div>
-</main>
-
-<div class="controles">
-  <button class="flecha" id="anterior" aria-label="Hoja anterior">‹</button>
-  <span class="num-pagina" id="numPagina"></span>
-  <button class="flecha" id="siguiente" aria-label="Hoja siguiente">›</button>
-</div>
-<a class="firma-pie" href="https://kalarca.com/" target="_blank" rel="noopener">Página hecha por <b>kalarca</b></a>
-
-<button class="resumen" id="resumen" hidden>
-  <span id="resumenTexto"></span>
-  <b>Ver pedido →</b>
-</button>
-
-<div class="velo" id="velo" hidden></div>
-<aside class="carrito" id="carrito" aria-label="Mi pedido" aria-hidden="true">
-  <div class="carrito-cab">
-    <h2>Mi pedido</h2>
-    <button class="cerrar" id="cerrarCarrito" aria-label="Cerrar">×</button>
-  </div>
-  <div class="carrito-cuerpo">
-    <ul class="lineas" id="lineas"></ul>
-    <p class="vacio" id="vacio">Aún no has agregado productos. Pasa las hojas del catálogo y toca <b>Agregar</b>.</p>
-    <div class="totales" id="totales" hidden>
-      <div><span>Subtotal</span><b id="subtotal">$0</b></div>
-      <p class="nota-peso">Valor aproximado: el peso puede variar un poco y el domicilio se coordina según tu barrio. El valor final te lo confirmamos por WhatsApp.</p>
-    </div>
-    <form class="datos" id="datos" hidden>
-      <h3>Datos para la entrega</h3>
-      <label>Nombre<input name="nombre" autocomplete="name" placeholder="¿A nombre de quién va el pedido?" required></label>
-      <label>Dirección<input name="direccion" autocomplete="street-address" placeholder="Ej.: Calle 10 # 5-20, casa 3" required></label>
-      <label>Barrio<input name="barrio" placeholder="Ej.: La Pola" required></label>
-      <button class="enviar" type="submit">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.6 14.1c-.2.7-1.4 1.3-2 1.4-.5.1-1.1.1-1.8-.1a16 16 0 0 1-1.7-.6 13 13 0 0 1-5-4.4 5.6 5.6 0 0 1-1.2-3 3.2 3.2 0 0 1 1-2.4 1 1 0 0 1 .8-.4h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6a8.8 8.8 0 0 0 1.6 2 8 8 0 0 0 2.4 1.5c.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 1c.3.1.5.2.5.3a2.4 2.4 0 0 1 0 1.2Z"/></svg>
-        Enviar pedido por WhatsApp
-      </button>
-      <p class="horario-aviso" id="horarioAviso" hidden></p>
-    </form>
-  </div>
-</aside>
-
-<div class="aviso" id="aviso" role="status"></div>
-<script src="app.js"></script>
-</body>
-</html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PROEX Cárnicos · menú</title>
+<link rel="canonical" href="https://kalarca.com/clientes/proex-carnicos/">
+<meta http-equiv="refresh" content="0; url=https://kalarca.com/clientes/proex-carnicos/">
+<script>location.replace('https://kalarca.com/clientes/proex-carnicos/' + location.search + location.hash);</script>
+</head><body style="font-family:sans-serif;text-align:center;padding:3em 1em">
+<p>El menú de PROEX Cárnicos se mudó.</p>
+<p><a href="https://kalarca.com/clientes/proex-carnicos/">Abrir el menú</a></p>
+</body></html>
