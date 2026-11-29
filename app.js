@@ -7,6 +7,7 @@
     telefonoVisible: '304 635 6119',
     porPagina: 6,
     clave: 'proex-pedido-v1',
+    kalarca: 'https://agenciapublicitariakalarca-tech.github.io/',
   };
 
   const $ = (s, el = document) => el.querySelector(s);
@@ -131,6 +132,7 @@
       <p>Lunes a sábado · 6:00 a. m. – 2:00 p. m.</p>
       <p>Domicilios en Ibagué · Norte · Centro · Sur · Oriente · Occidente</p>
       <a class="btn-wa" href="https://wa.me/${CONFIG.whatsapp}" target="_blank" rel="noopener">${svgWa()} Escribir por WhatsApp</a>
+      <a class="firma" href="${CONFIG.kalarca}" target="_blank" rel="noopener">Página hecha por <b>kalarca</b></a>
     </div>` });
   }
 

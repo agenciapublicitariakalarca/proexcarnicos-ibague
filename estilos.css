@@ -81,6 +81,9 @@ button { font: inherit; color: inherit; cursor: pointer; }
   content: ""; position: absolute; inset: 8px -6px -10px; border-radius: 6px;
   background: rgba(0,0,0,.6); filter: blur(14px); transform: translateZ(-2px);
 }
+/* libro cerrado: la sombra solo bajo la tapa visible */
+.libro.cerrado:not(.simple)::before { left: 50%; }
+.libro.al-final:not(.simple)::before { right: 50%; }
 /* libro cerrado (solo portada a la derecha): se corre para quedar centrado */
 .libro.cerrado:not(.simple) { transform: translateX(calc(var(--pw) * -.5)); }
 .libro.al-final:not(.simple) { transform: translateX(calc(var(--pw) * .5)); }
@@ -303,6 +306,15 @@ body.con-pedido .controles { padding-bottom: 4.4rem; }
   transition: opacity .25s, transform .25s; pointer-events: none; white-space: nowrap;
 }
 .aviso.ver { opacity: 1; transform: translate(-50%, 0); }
+
+/* firma de la agencia */
+.firma { margin-top: 1.2em; font-size: .6em; color: #8a847b; text-decoration: none; letter-spacing: .04em; }
+.firma b, .firma-pie b { color: var(--texto); font-weight: 800; letter-spacing: .02em; }
+.firma-pie {
+  display: block; text-align: center; font-size: .68rem; color: #7d776f; text-decoration: none;
+  padding: 0 0 max(.45rem, env(safe-area-inset-bottom)); margin-top: -.3rem; letter-spacing: .04em;
+}
+body.con-pedido .firma-pie { display: none; }
 
 @media (prefers-reduced-motion: reduce) {
   .hoja, .libro { transition-duration: .01s !important; }
