@@ -406,29 +406,6 @@
     clearTimeout(tAviso); tAviso = setTimeout(() => a.classList.remove('ver'), ms);
   }
 
-  /* ---------------- como app (instalable y sin señal) ---------------- */
-  if ('serviceWorker' in navigator) {
-    window.addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));
-  }
-  const yaInstalada = matchMedia('(display-mode: standalone)').matches || navigator.standalone;
-  const btnInstalar = $('#instalar');
-  let pedidoInstalar = null;
-  window.addEventListener('beforeinstallprompt', e => {
-    e.preventDefault(); pedidoInstalar = e; if (!yaInstalada) btnInstalar.hidden = false;
-  });
-  const esIPhone = /iphone|ipad|ipod/i.test(navigator.userAgent);
-  if (esIPhone && !yaInstalada) btnInstalar.hidden = false;
-  btnInstalar.addEventListener('click', async () => {
-    if (pedidoInstalar) {
-      pedidoInstalar.prompt();
-      const r = await pedidoInstalar.userChoice; pedidoInstalar = null;
-      if (r.outcome === 'accepted') btnInstalar.hidden = true;
-    } else if (esIPhone) {
-      avisar('Toca Compartir ⬆️ y luego «Agregar a inicio»', 4500);
-    }
-  });
-  window.addEventListener('appinstalled', () => { btnInstalar.hidden = true; avisar('¡Listo! PROEX quedó en tu pantalla de inicio'); });
-
   /* ---------------- inicio ---------------- */
   fetch('productos.json').then(r => r.json()).then(data => {
     categorias = data;
