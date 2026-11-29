@@ -1,0 +1,439 @@
+[
+ {
+  "id": "pollo",
+  "nombre": "Pollo",
+  "productos": [
+   {
+    "id": "alas",
+    "nombre": "Alas",
+    "precio": 10000,
+    "unidad": "kg",
+    "foto": "img/alas.jpg"
+   },
+   {
+    "id": "alas-sin-costillar",
+    "nombre": "Alas sin costillar",
+    "precio": 13000,
+    "unidad": "kg",
+    "foto": "img/alas-sin-costillar.jpg"
+   },
+   {
+    "id": "pollo-entero",
+    "nombre": "Pollo entero",
+    "precio": 14000,
+    "unidad": "kg",
+    "foto": "img/pollo-entero.jpg"
+   },
+   {
+    "id": "molleja-de-pollo",
+    "nombre": "Molleja de pollo",
+    "precio": 14000,
+    "unidad": "kg",
+    "foto": "img/molleja-de-pollo.jpg"
+   },
+   {
+    "id": "pechuga-campesina",
+    "nombre": "Pechuga campesina",
+    "precio": 17000,
+    "unidad": "kg",
+    "foto": "img/pechuga-campesina.jpg"
+   },
+   {
+    "id": "pechuga-marinada",
+    "nombre": "Pechuga marinada",
+    "precio": 14500,
+    "unidad": "kg",
+    "foto": "img/pechuga-marinada.jpg"
+   },
+   {
+    "id": "pernil-de-pollo",
+    "nombre": "Pernil de pollo",
+    "precio": 11000,
+    "unidad": "kg",
+    "foto": "img/pernil-de-pollo.jpg"
+   },
+   {
+    "id": "pernil-campesino",
+    "nombre": "Pernil campesino",
+    "precio": 11000,
+    "unidad": "kg",
+    "foto": "img/pernil-campesino.jpg"
+   },
+   {
+    "id": "pernil-marinado",
+    "nombre": "Pernil marinado",
+    "precio": 9000,
+    "unidad": "kg",
+    "foto": "img/pernil-marinado.jpg"
+   },
+   {
+    "id": "contramuslo",
+    "nombre": "Contramuslo",
+    "precio": 11600,
+    "unidad": "kg",
+    "foto": "img/contramuslo.jpg"
+   },
+   {
+    "id": "patas-de-pollo",
+    "nombre": "Patas de pollo",
+    "precio": 6000,
+    "unidad": "kg",
+    "foto": "img/patas-de-pollo.jpg"
+   },
+   {
+    "id": "menudencia-de-pollo",
+    "nombre": "Menudencia de pollo",
+    "precio": 7000,
+    "unidad": "kg",
+    "foto": "img/menudencia-de-pollo.jpg"
+   }
+  ]
+ },
+ {
+  "id": "res",
+  "nombre": "Cortes de res",
+  "productos": [
+   {
+    "id": "bola-negra",
+    "nombre": "Bola negra",
+    "precio": 38000,
+    "unidad": "kg",
+    "foto": "img/bola-negra.jpg"
+   },
+   {
+    "id": "cadera",
+    "nombre": "Cadera",
+    "precio": 38000,
+    "unidad": "kg",
+    "foto": "img/cadera.jpg"
+   },
+   {
+    "id": "tabla-o-posta",
+    "nombre": "Tabla o posta",
+    "precio": 38000,
+    "unidad": "kg",
+    "foto": "img/tabla-o-posta.jpg"
+   },
+   {
+    "id": "caderita",
+    "nombre": "Caderita",
+    "precio": 38000,
+    "unidad": "kg",
+    "foto": "img/caderita.jpg"
+   },
+   {
+    "id": "carne-molida",
+    "nombre": "Carne molida",
+    "precio": 28000,
+    "unidad": "kg",
+    "foto": "img/carne-molida.jpg"
+   },
+   {
+    "id": "asadura-de-res",
+    "nombre": "Asadura de res",
+    "precio": 18000,
+    "unidad": "kg",
+    "foto": "img/asadura-de-res.jpg"
+   },
+   {
+    "id": "bofe",
+    "nombre": "Bofe",
+    "precio": 12000,
+    "unidad": "kg",
+    "foto": "img/bofe.jpg"
+   },
+   {
+    "id": "cogote-de-res",
+    "nombre": "Cogote de res",
+    "precio": 16000,
+    "unidad": "kg",
+    "foto": "img/cogote-de-res.jpg"
+   },
+   {
+    "id": "bola-brazo",
+    "nombre": "Bola brazo",
+    "precio": 32000,
+    "unidad": "kg",
+    "foto": "img/bola-brazo.jpg"
+   },
+   {
+    "id": "costilla-de-res",
+    "nombre": "Costilla de res",
+    "precio": 20000,
+    "unidad": "kg",
+    "foto": "img/costilla-de-res.jpg"
+   },
+   {
+    "id": "falda-de-res",
+    "nombre": "Falda de res",
+    "precio": 29000,
+    "unidad": "kg",
+    "foto": "img/falda-de-res.jpg"
+   },
+   {
+    "id": "higado",
+    "nombre": "Hígado",
+    "precio": 20000,
+    "unidad": "kg",
+    "foto": "img/higado.jpg"
+   },
+   {
+    "id": "hueso-de-aguja",
+    "nombre": "Hueso de aguja",
+    "precio": 10000,
+    "unidad": "kg",
+    "foto": "img/hueso-de-aguja.jpg"
+   },
+   {
+    "id": "lomo-fino-de-res",
+    "nombre": "Lomo fino de res",
+    "precio": 59000,
+    "unidad": "kg",
+    "foto": "img/lomo-fino-de-res.jpg"
+   },
+   {
+    "id": "punta-de-anca",
+    "nombre": "Punta de anca",
+    "precio": 45000,
+    "unidad": "kg",
+    "foto": "img/punta-de-anca.jpg"
+   },
+   {
+    "id": "chata",
+    "nombre": "Chata",
+    "precio": 49000,
+    "unidad": "kg",
+    "foto": "img/chata.jpg"
+   },
+   {
+    "id": "murillo",
+    "nombre": "Murillo",
+    "precio": 28000,
+    "unidad": "kg",
+    "foto": "img/murillo.jpg"
+   },
+   {
+    "id": "pecho",
+    "nombre": "Pecho",
+    "precio": 30000,
+    "unidad": "kg",
+    "foto": "img/pecho.jpg"
+   },
+   {
+    "id": "milanesa",
+    "nombre": "Milanesa",
+    "precio": 28000,
+    "unidad": "kg",
+    "foto": "img/milanesa.jpg"
+   },
+   {
+    "id": "milanesa-especial",
+    "nombre": "Milanesa especial",
+    "precio": 30000,
+    "unidad": "kg",
+    "foto": "img/milanesa-especial.jpg"
+   },
+   {
+    "id": "pajarilla",
+    "nombre": "Pajarilla",
+    "precio": 18000,
+    "unidad": "kg",
+    "foto": "img/pajarilla.jpg"
+   },
+   {
+    "id": "menudencia-de-res",
+    "nombre": "Menudencia de res",
+    "precio": 6000,
+    "unidad": "kg",
+    "foto": "img/menudencia-de-res.jpg"
+   },
+   {
+    "id": "callo",
+    "nombre": "Callo",
+    "precio": 18000,
+    "unidad": "kg",
+    "foto": "img/callo.jpg"
+   },
+   {
+    "id": "mano-de-res",
+    "nombre": "Mano de res",
+    "precio": 10000,
+    "unidad": "unidad",
+    "foto": "img/mano-de-res.jpg"
+   },
+   {
+    "id": "lengua",
+    "nombre": "Lengua",
+    "precio": 28000,
+    "unidad": "kg",
+    "foto": "img/lengua.jpg"
+   }
+  ]
+ },
+ {
+  "id": "cerdo",
+  "nombre": "Cerdo",
+  "productos": [
+   {
+    "id": "cerdo-para-desmechar",
+    "nombre": "Cerdo para desmechar",
+    "precio": 21000,
+    "unidad": "kg",
+    "foto": "img/cerdo-para-desmechar.jpg"
+   },
+   {
+    "id": "cerdo-especial",
+    "nombre": "Cerdo especial",
+    "precio": 20000,
+    "unidad": "kg",
+    "foto": "img/cerdo-especial.jpg"
+   },
+   {
+    "id": "cerdo-por-mayor",
+    "nombre": "Cerdo por mayor",
+    "precio": 16000,
+    "unidad": "kg",
+    "foto": "img/cerdo-por-mayor.jpg"
+   },
+   {
+    "id": "pierna-con-piel-y-hueso",
+    "nombre": "Pierna con piel y hueso",
+    "precio": 15000,
+    "unidad": "kg",
+    "foto": "img/pierna-con-piel-y-hueso.jpg"
+   },
+   {
+    "id": "chuleta-de-cerdo",
+    "nombre": "Chuleta de cerdo",
+    "precio": 14000,
+    "unidad": "kg",
+    "foto": "img/chuleta-de-cerdo.jpg"
+   },
+   {
+    "id": "costilla-de-cerdo",
+    "nombre": "Costilla de cerdo",
+    "precio": 22000,
+    "unidad": "kg",
+    "foto": "img/costilla-de-cerdo.jpg"
+   },
+   {
+    "id": "espinazo-de-cerdo",
+    "nombre": "Espinazo de cerdo",
+    "precio": 12000,
+    "unidad": "kg",
+    "foto": "img/espinazo-de-cerdo.jpg"
+   },
+   {
+    "id": "lomo-de-cerdo",
+    "nombre": "Lomo de cerdo",
+    "precio": 23000,
+    "unidad": "kg",
+    "foto": "img/lomo-de-cerdo.jpg"
+   },
+   {
+    "id": "tocino",
+    "nombre": "Tocino",
+    "precio": 10000,
+    "unidad": "kg",
+    "foto": "img/tocino.jpg"
+   },
+   {
+    "id": "tocineta",
+    "nombre": "Tocineta",
+    "precio": 24000,
+    "unidad": "kg",
+    "foto": "img/tocineta.jpg"
+   },
+   {
+    "id": "brazo-corriente",
+    "nombre": "Brazo corriente",
+    "precio": 15000,
+    "unidad": "kg",
+    "foto": "img/brazo-corriente.jpg"
+   },
+   {
+    "id": "brazo-especial",
+    "nombre": "Brazo especial",
+    "precio": 16500,
+    "unidad": "kg",
+    "foto": "img/brazo-especial.jpg"
+   },
+   {
+    "id": "costilla-san-luis",
+    "nombre": "Costilla San Luis",
+    "precio": 18000,
+    "unidad": "kg",
+    "foto": "img/costilla-san-luis.jpg"
+   },
+   {
+    "id": "pezuna",
+    "nombre": "Pezuña",
+    "precio": 12000,
+    "unidad": "kg",
+    "foto": "img/pezuna.jpg"
+   },
+   {
+    "id": "coditos",
+    "nombre": "Coditos",
+    "precio": 16000,
+    "unidad": "kg",
+    "foto": "img/coditos.jpg"
+   }
+  ]
+ },
+ {
+  "id": "otros",
+  "nombre": "Otros",
+  "productos": [
+   {
+    "id": "chorizos-de-cerdo",
+    "nombre": "Chorizos de cerdo",
+    "precio": 15000,
+    "unidad": "paquete x 5",
+    "foto": "img/chorizos-de-cerdo.jpg"
+   },
+   {
+    "id": "chunchulla",
+    "nombre": "Chunchulla",
+    "precio": 12000,
+    "unidad": "kg",
+    "foto": "img/chunchulla.jpg"
+   },
+   {
+    "id": "papada",
+    "nombre": "Papada",
+    "precio": 18000,
+    "unidad": "kg",
+    "foto": "img/papada.jpg"
+   },
+   {
+    "id": "sobrebarriga",
+    "nombre": "Sobrebarriga",
+    "precio": 30000,
+    "unidad": "kg",
+    "foto": "img/sobrebarriga.jpg"
+   },
+   {
+    "id": "empella",
+    "nombre": "Empella",
+    "precio": 14000,
+    "unidad": "kg",
+    "foto": "img/empella.jpg"
+   },
+   {
+    "id": "costilla-asado-de-tira",
+    "nombre": "Costilla asado de tira",
+    "precio": 20000,
+    "unidad": "kg",
+    "foto": "img/costilla-asado-de-tira.jpg"
+   },
+   {
+    "id": "costilla-de-pierna",
+    "nombre": "Costilla de pierna",
+    "precio": 20000,
+    "unidad": "kg",
+    "foto": "img/costilla-de-pierna.jpg"
+   }
+  ]
+ }
+]
